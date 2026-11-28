@@ -69,8 +69,8 @@ export const projects = [
     techStack: ['React 18', 'TypeScript', 'Tailwind', 'Radix UI', 'Express', 'PostgreSQL', 'Drizzle', 'Playwright'],
     codeLink: 'https://github.com/hexawulf/CodePatchwork',
     liveLink: 'https://codepatchwork.com',
-    version: 'v2.1.2',
-    releaseLink: 'https://github.com/hexawulf/CodePatchwork/releases/tag/v2.1.2',
+    version: 'v2.1.3',
+    releaseLink: 'https://github.com/hexawulf/CodePatchwork/releases/tag/v2.1.3',
   },
   {
     icon: '📝',
@@ -79,8 +79,8 @@ export const projects = [
     techStack: ['React 18', 'TypeScript', 'Vite', 'Tailwind', 'Monaco Editor', 'KaTeX', 'Vitest'],
     codeLink: 'https://github.com/hexawulf/MarkdownMate',
     liveLink: 'https://markdownmate.org',
-    version: 'v3.5.1',
-    releaseLink: 'https://github.com/hexawulf/MarkdownMate/releases/tag/v3.5.1',
+    version: 'v3.5.2',
+    releaseLink: 'https://github.com/hexawulf/MarkdownMate/releases/tag/v3.5.2',
   },
   {
     icon: '🐍',
