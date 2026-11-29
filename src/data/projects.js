@@ -120,7 +120,7 @@ export const projects = [
     techStack: ['React 18', 'Express 4', 'MongoDB', 'Recharts', 'Firebase Auth'],
     codeLink: 'https://github.com/hexawulf/reading-habit-tracker',
     liveLink: 'https://mybooks.piapps.dev',
-    version: 'v1.3.0',
-    releaseLink: 'https://github.com/hexawulf/reading-habit-tracker/releases/tag/v1.3.0',
+    version: 'v1.3.1',
+    releaseLink: 'https://github.com/hexawulf/reading-habit-tracker/releases/tag/v1.3.1',
   }
 ];
