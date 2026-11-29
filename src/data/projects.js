@@ -102,5 +102,25 @@ export const projects = [
     liveLink: 'https://snippetmate.com',
     version: 'v3.0.0',
     releaseLink: 'https://github.com/hexawulf/SnippetMate/releases/tag/v3.0.0',
+  },
+  {
+    icon: '📊',
+    title: 'TableTamer',
+    description: 'Search, sort and edit CSV files in your browser, then export the results as CSV or JSON. Your data stays on your device.',
+    techStack: ['React 18', 'TypeScript', 'Vite 7', 'PapaParse'],
+    codeLink: 'https://github.com/hexawulf/tabletamer',
+    liveLink: 'https://tabletamer.piapps.dev',
+    version: 'v1.3.1',
+    releaseLink: 'https://github.com/hexawulf/tabletamer/releases/tag/v1.3.1',
+  },
+  {
+    icon: '📚',
+    title: 'Reading Habit Tracker',
+    description: 'Turn a Goodreads export into reading stats, progress and author insights. Optional sign-in syncs your library across devices.',
+    techStack: ['React 18', 'Express 4', 'MongoDB', 'Recharts', 'Firebase Auth'],
+    codeLink: 'https://github.com/hexawulf/reading-habit-tracker',
+    liveLink: 'https://mybooks.piapps.dev',
+    version: 'v1.3.0',
+    releaseLink: 'https://github.com/hexawulf/reading-habit-tracker/releases/tag/v1.3.0',
   }
 ];
