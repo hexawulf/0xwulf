@@ -27,8 +27,8 @@ export const projects = [
     techStack: ['React 19', 'TypeScript', 'Vite', 'Tailwind', 'Express', 'PostgreSQL', 'Drizzle', 'Playwright'],
     codeLink: 'https://github.com/hexawulf/PiTasker',
     liveLink: 'https://pitasker.dev',
-    version: 'v3.0.0',
-    releaseLink: 'https://github.com/hexawulf/PiTasker/releases/tag/v3.0.0',
+    version: 'v3.1.0',
+    releaseLink: 'https://github.com/hexawulf/PiTasker/releases/tag/v3.1.0',
   },
   {
     icon: '📦',
