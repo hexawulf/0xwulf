@@ -23,12 +23,12 @@ export const projects = [
   {
     icon: '⏱️',
     title: 'PiTasker',
-    description: 'A web UI for cron on my Raspberry Pi servers. Edit jobs with a diff shown before every write, run them on demand, and keep a run history. Small read-only agents pull in everything scheduled across my other machines too, both crontabs and systemd timers.',
+    description: 'A crontab builder for my Linux fleet. Small read-only agents pull in every crontab and systemd timer. I edit jobs with a plain-language schedule builder, lint and a 24-hour timeline, then paste a hash-guarded install snippet on the node. PiTasker itself never writes a crontab or runs a job.',
     techStack: ['React 19', 'TypeScript', 'Vite', 'Tailwind', 'Express', 'PostgreSQL', 'Drizzle', 'Playwright'],
     codeLink: 'https://github.com/hexawulf/PiTasker',
     liveLink: 'https://pitasker.dev',
-    version: 'v3.1.0',
-    releaseLink: 'https://github.com/hexawulf/PiTasker/releases/tag/v3.1.0',
+    version: 'v4.0.1',
+    releaseLink: 'https://github.com/hexawulf/PiTasker/releases/tag/v4.0.1',
   },
   {
     icon: '📦',
