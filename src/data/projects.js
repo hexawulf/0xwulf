@@ -6,8 +6,8 @@ export const projects = [
     techStack: ['React 19', 'Express 5', 'TypeScript', 'Prisma', 'SQLite', 'Redis', 'Playwright', 'Docker'],
     codeLink: 'https://github.com/hexawulf/ContainerYard',
     liveLink: 'https://containeryard.org',
-    version: 'v6.2.0',
-    releaseLink: 'https://github.com/hexawulf/ContainerYard/releases/tag/v6.2.0',
+    version: 'v6.2.1',
+    releaseLink: 'https://github.com/hexawulf/ContainerYard/releases/tag/v6.2.1',
     dockerLink: 'https://hub.docker.com/r/0xwulf/containeryard',
   },
   {
@@ -17,8 +17,8 @@ export const projects = [
     techStack: ['React 19', 'TypeScript', 'Vite', 'Tailwind', 'Express', 'PostgreSQL', 'Playwright'],
     codeLink: 'https://github.com/hexawulf/PiDeck',
     liveLink: 'https://pideck.dev',
-    version: 'v3.0.0',
-    releaseLink: 'https://github.com/hexawulf/PiDeck/releases/tag/v3.0.0',
+    version: 'v3.0.1',
+    releaseLink: 'https://github.com/hexawulf/PiDeck/releases/tag/v3.0.1',
   },
   {
     icon: '⏱️',
@@ -89,8 +89,8 @@ export const projects = [
     techStack: ['TypeScript', 'Vite', 'CodeMirror 6', 'Pyodide', 'Vitest', 'Docker'],
     codeLink: 'https://github.com/hexawulf/py-scratchpad',
     liveLink: 'https://py-scratchpad.com',
-    version: 'v0.3.12',
-    releaseLink: 'https://github.com/hexawulf/py-scratchpad/releases/tag/v0.3.12',
+    version: 'v0.3.14',
+    releaseLink: 'https://github.com/hexawulf/py-scratchpad/releases/tag/v0.3.14',
     dockerLink: 'https://hub.docker.com/r/0xwulf/py-scratchpad',
   },
   {
