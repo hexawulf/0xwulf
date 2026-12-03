@@ -96,12 +96,12 @@ export const projects = [
   {
     icon: '✂️',
     title: 'SnippetMate',
-    description: 'Keep-inspired snippet manager with private Google sign-in, labels, full-text search, and Markdown or JSON import/export.',
+    description: 'News-reading passage clipper with notes, bookmarklet & Android share capture, Sources and tag filters, a no-login /demo, and Markdown/JSON import/export.',
     techStack: ['Vue 3', 'Vite', 'Bootstrap 5.3', 'Node.js', 'Express', 'MySQL 8', 'Firebase Auth'],
     codeLink: 'https://github.com/hexawulf/SnippetMate',
     liveLink: 'https://snippetmate.com',
-    version: 'v3.0.0',
-    releaseLink: 'https://github.com/hexawulf/SnippetMate/releases/tag/v3.0.0',
+    version: 'v4.0.0',
+    releaseLink: 'https://github.com/hexawulf/SnippetMate/releases/tag/v4.0.0',
   },
   {
     icon: '📊',
