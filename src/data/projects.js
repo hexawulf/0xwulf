@@ -89,8 +89,8 @@ export const projects = [
     techStack: ['TypeScript', 'Vite', 'CodeMirror 6', 'Pyodide', 'Vitest', 'Docker'],
     codeLink: 'https://github.com/hexawulf/py-scratchpad',
     liveLink: 'https://py-scratchpad.com',
-    version: 'v0.3.14',
-    releaseLink: 'https://github.com/hexawulf/py-scratchpad/releases/tag/v0.3.14',
+    version: 'v0.4.1',
+    releaseLink: 'https://github.com/hexawulf/py-scratchpad/releases/tag/v0.4.1',
     dockerLink: 'https://hub.docker.com/r/0xwulf/py-scratchpad',
   },
   {
