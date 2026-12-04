@@ -110,8 +110,8 @@ export const projects = [
     techStack: ['React 18', 'TypeScript', 'Vite 7', 'PapaParse'],
     codeLink: 'https://github.com/hexawulf/tabletamer',
     liveLink: 'https://tabletamer.piapps.dev',
-    version: 'v1.3.1',
-    releaseLink: 'https://github.com/hexawulf/tabletamer/releases/tag/v1.3.1',
+    version: 'v1.3.2',
+    releaseLink: 'https://github.com/hexawulf/tabletamer/releases/tag/v1.3.2',
   },
   {
     icon: '📚',
