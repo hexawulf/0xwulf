@@ -116,11 +116,11 @@ export const projects = [
   {
     icon: '📚',
     title: 'Reading Habit Tracker',
-    description: 'Turn a Goodreads export into reading stats, progress and author insights. Optional sign-in syncs your library across devices.',
-    techStack: ['React 18', 'Express 4', 'MongoDB', 'Recharts', 'Firebase Auth'],
+    description: 'Turn a Goodreads export into reading stats, pace to goal and a to-read pile, or try the demo library without an account. Optional sign-in syncs your library across devices.',
+    techStack: ['React 19', 'Express 5', 'MongoDB', 'Recharts', 'Firebase Auth'],
     codeLink: 'https://github.com/hexawulf/reading-habit-tracker',
     liveLink: 'https://mybooks.piapps.dev',
-    version: 'v1.3.1',
-    releaseLink: 'https://github.com/hexawulf/reading-habit-tracker/releases/tag/v1.3.1',
+    version: 'v1.4.0',
+    releaseLink: 'https://github.com/hexawulf/reading-habit-tracker/releases/tag/v1.4.0',
   }
 ];
