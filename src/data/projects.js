@@ -106,12 +106,12 @@ export const projects = [
   {
     icon: '📊',
     title: 'TableTamer',
-    description: 'Filter, summarize, clean and edit CSV files in your browser, then export the results as CSV or JSON. Your data stays on your device.',
-    techStack: ['React 18', 'TypeScript', 'Vite 7', 'PapaParse'],
+    description: 'Filter, summarize, clean and edit CSV files in your browser, with money columns that sort and sum correctly. Export as CSV or JSON. Your data stays on your device.',
+    techStack: ['React 19', 'TypeScript', 'Vite 7', 'PapaParse'],
     codeLink: 'https://github.com/hexawulf/tabletamer',
     liveLink: 'https://tabletamer.piapps.dev',
-    version: 'v1.4.0',
-    releaseLink: 'https://github.com/hexawulf/tabletamer/releases/tag/v1.4.0',
+    version: 'v1.5.0',
+    releaseLink: 'https://github.com/hexawulf/tabletamer/releases/tag/v1.5.0',
   },
   {
     icon: '📚',
