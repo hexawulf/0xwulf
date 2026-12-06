@@ -59,8 +59,8 @@ export const projects = [
     techStack: ['Java 17', 'Spring Boot 4.2', 'Spring Security', 'Bouncy Castle', 'Thymeleaf', 'JUnit 5', 'Playwright'],
     codeLink: 'https://github.com/hexawulf/KeyJolt',
     liveLink: 'https://keyjolt.dev',
-    version: 'v1.4.0',
-    releaseLink: 'https://github.com/hexawulf/KeyJolt/releases/tag/v1.4.0',
+    version: 'v1.4.1',
+    releaseLink: 'https://github.com/hexawulf/KeyJolt/releases/tag/v1.4.1',
   },
   {
     icon: '🧩',
@@ -69,8 +69,8 @@ export const projects = [
     techStack: ['React 19', 'TypeScript', 'Tailwind', 'Radix UI', 'Express', 'PostgreSQL', 'Drizzle', 'Playwright'],
     codeLink: 'https://github.com/hexawulf/CodePatchwork',
     liveLink: 'https://codepatchwork.com',
-    version: 'v3.1.0',
-    releaseLink: 'https://github.com/hexawulf/CodePatchwork/releases/tag/v3.1.0',
+    version: 'v3.1.1',
+    releaseLink: 'https://github.com/hexawulf/CodePatchwork/releases/tag/v3.1.1',
   },
   {
     icon: '📝',
