@@ -1,5 +1,15 @@
 export const projects = [
   {
+    icon: '🍓',
+    title: 'PiDeck',
+    description: 'Control hub for my Raspberry Pi homelab. A dashboard on my Pi 5 pulls from small read-only agents on LAN machines, cloud VPSes (over WireGuard) and a Synology NAS. It shows live metrics with 90-day history, a fast log viewer, Docker and PM2 apps, systemd services and cron, and sends alerts to ntfy, a signed webhook or an Uptime Kuma push monitor. Try the real app on a synthetic fleet at /demo, or run it from the multi-arch Docker image.',
+    techStack: ['React 19', 'TypeScript', 'Vite', 'Tailwind', 'Express', 'PostgreSQL', 'Docker', 'Playwright'],
+    codeLink: 'https://github.com/hexawulf/PiDeck',
+    liveLink: 'https://pideck.dev',
+    version: 'v3.2.1',
+    releaseLink: 'https://github.com/hexawulf/PiDeck/releases/tag/v3.2.1',
+  },
+  {
     icon: '🐳',
     title: 'ContainerYard',
     description: 'Log-first Docker observability: real-time log streaming, Compose stack views and per-container metrics across several Docker and cAdvisor hosts, with roles and an audit log. Ships as a multi-arch image (amd64 and arm64) on Docker Hub, with SBOM and provenance from CI.',
@@ -9,16 +19,6 @@ export const projects = [
     version: 'v6.2.1',
     releaseLink: 'https://github.com/hexawulf/ContainerYard/releases/tag/v6.2.1',
     dockerLink: 'https://hub.docker.com/r/0xwulf/containeryard',
-  },
-  {
-    icon: '🍓',
-    title: 'PiDeck',
-    description: 'Control hub for my Raspberry Pi homelab. A dashboard on my Pi 5 pulls from small read-only agents on LAN machines, cloud VPSes (over WireGuard) and a Synology NAS. It shows live metrics with 90-day history, a fast log viewer, Docker and PM2 apps, systemd services and cron, and sends alerts to ntfy, a signed webhook or an Uptime Kuma push monitor. Try the real app on a synthetic fleet at /demo, or run it from the multi-arch Docker image.',
-    techStack: ['React 19', 'TypeScript', 'Vite', 'Tailwind', 'Express', 'PostgreSQL', 'Docker', 'Playwright'],
-    codeLink: 'https://github.com/hexawulf/PiDeck',
-    liveLink: 'https://pideck.dev',
-    version: 'v3.2.1',
-    releaseLink: 'https://github.com/hexawulf/PiDeck/releases/tag/v3.2.1',
   },
   {
     icon: '⏱️',
