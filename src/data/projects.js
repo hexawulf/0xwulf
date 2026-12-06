@@ -8,6 +8,7 @@ export const projects = [
     liveLink: 'https://pideck.dev',
     version: 'v3.2.1',
     releaseLink: 'https://github.com/hexawulf/PiDeck/releases/tag/v3.2.1',
+    dockerLink: 'https://hub.docker.com/r/0xwulf/pideck',
   },
   {
     icon: '🐳',

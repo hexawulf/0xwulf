@@ -1,4 +1,4 @@
-import { projects } from './src/data/projects.js?v=12';
+import { projects } from './src/data/projects.js?v=13';
 
 document.addEventListener('DOMContentLoaded', function() {
     // Typewriter effect
