@@ -1,0 +1,28 @@
+# 0xWulf
+
+> 0xwulf.dev is the portfolio of 0xWulf (Erling Wulf Weinreich), a developer who builds and self-hosts small, security-hardened web apps on a Raspberry Pi homelab. The work covers Java and TypeScript, Linux fleet tooling and AI tooling.
+
+Each project below is open source on GitHub, and most run on their own domain with a no-login way to try them. Contact: dev@0xwulf.dev.
+
+## Projects
+- [PiDeck](https://pideck.dev/): dashboard for a fleet of Raspberry Pi and Linux hosts: metrics, history, logs, Docker, pm2, cron and alerts
+- [ContainerYard](https://containeryard.org/): log-first Docker observability dashboard for one or more hosts
+- [PiTasker](https://pitasker.dev/): read-only crontab viewer and crontab builder for a Linux fleet
+- [Stocky](https://github.com/hexawulf/stocky): self-hosted homelab hardware inventory (PocketBase, Docker)
+- [sql-scratchpad](https://sql-scratchpad.com/): SQL playground in the browser with disposable MariaDB workspaces
+- [KeyJolt](https://keyjolt.dev/): PGP and SSH key pair generator with automatic cleanup
+- [CodePatchwork](https://codepatchwork.com/): keyboard-first code snippet library with public sharing
+- [MarkdownMate](https://markdownmate.org/): local-first Markdown editor with live preview
+- [py-scratchpad](https://py-scratchpad.com/): browser-only Python scratchpad that runs CPython in the tab (Pyodide)
+- [SnippetMate](https://www.snippetmate.com/): clip, annotate and tag passages from online articles
+- [TableTamer](https://tabletamer.piapps.dev/): CSV viewer and cleaner that runs in the browser
+- [Reading Habit Tracker](https://mybooks.piapps.dev/): reading dashboard from a Goodreads export
+
+## Source
+- [GitHub profile](https://github.com/hexawulf): all public repositories
+- [Portfolio source](https://github.com/hexawulf/0xwulf): this site (plain HTML, CSS and JavaScript on GitHub Pages)
+
+## Optional
+- [piapps.dev](https://piapps.dev/): landing page for the self-hosted apps
+- [p05.dev](https://p05.dev/): interactive probability and statistics workbench
+- [linux-machine.com](https://linux-machine.com/): stocky-cli, a privacy-safe spec card of a Linux machine

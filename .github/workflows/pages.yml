@@ -36,6 +36,8 @@ jobs:
           test -f robots.txt
           test -f sitemap.xml
           test -f index.html
+          test -f llms.txt
+          grep -q '^# 0xWulf$' llms.txt
           grep -q '^User-agent: \*$' robots.txt
           grep -q '^Allow: /$' robots.txt
           grep -q '^Sitemap: https://0xwulf.dev/sitemap.xml$' robots.txt
