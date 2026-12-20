@@ -17,8 +17,8 @@ export const projects = [
     techStack: ['React 19', 'Express 5', 'TypeScript', 'Prisma', 'SQLite', 'Redis', 'Playwright', 'Docker'],
     codeLink: 'https://github.com/hexawulf/ContainerYard',
     liveLink: 'https://containeryard.org',
-    version: 'v7.1.0',
-    releaseLink: 'https://github.com/hexawulf/ContainerYard/releases/tag/v7.1.0',
+    version: 'v7.1.1',
+    releaseLink: 'https://github.com/hexawulf/ContainerYard/releases/tag/v7.1.1',
     dockerLink: 'https://hub.docker.com/r/0xwulf/containeryard',
   },
   {
