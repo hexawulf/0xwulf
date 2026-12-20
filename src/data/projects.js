@@ -13,12 +13,12 @@ export const projects = [
   {
     icon: '🐳',
     title: 'ContainerYard',
-    description: 'Log-first Docker observability: real-time log streaming, live container events, Compose stack views and per-container metrics across several Docker and cAdvisor hosts, with alerts to ntfy or a webhook, roles and an audit log. Ships as a multi-arch image (amd64 and arm64) on Docker Hub, with SBOM and provenance from CI.',
+    description: 'Log-first Docker observability: real-time log streaming, live container events, Compose stack views and per-container metrics across several Docker and cAdvisor hosts, with alerts to ntfy or a webhook, roles and an audit log. Ships as a multi-arch image (amd64 and arm64) on Docker Hub, with SBOM and provenance from CI. Try it without an account at containeryard.org/demo.',
     techStack: ['React 19', 'Express 5', 'TypeScript', 'Prisma', 'SQLite', 'Redis', 'Playwright', 'Docker'],
     codeLink: 'https://github.com/hexawulf/ContainerYard',
     liveLink: 'https://containeryard.org',
-    version: 'v7.0.1',
-    releaseLink: 'https://github.com/hexawulf/ContainerYard/releases/tag/v7.0.1',
+    version: 'v7.1.0',
+    releaseLink: 'https://github.com/hexawulf/ContainerYard/releases/tag/v7.1.0',
     dockerLink: 'https://hub.docker.com/r/0xwulf/containeryard',
   },
   {
