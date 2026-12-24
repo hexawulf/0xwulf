@@ -2,12 +2,12 @@ export const projects = [
   {
     icon: '🍓',
     title: 'PiDeck',
-    description: 'Control hub for my Raspberry Pi homelab. A dashboard on my Pi 5 pulls from small read-only agents on LAN machines, cloud VPSes (over WireGuard) and a Synology NAS. It shows live metrics with 90-day history, a fast log viewer, Docker and PM2 apps, systemd services and cron, and sends alerts to ntfy, a signed webhook or an Uptime Kuma push monitor. Try the real app on a synthetic fleet at /demo, or run it from the multi-arch Docker image.',
+    description: 'Control hub for my Raspberry Pi homelab. A dashboard on my Pi 5 pulls from small read-only agents on LAN machines, cloud VPSes (over WireGuard) and a Synology NAS. It shows live metrics with 90-day history, a log viewer that searches and downloads whole files, Docker and PM2 apps, systemd services and cron. It keeps a year of alerts and an audit log of who did what, and sends alerts to ntfy, a signed webhook or an Uptime Kuma push monitor. Try the real app on a synthetic fleet at /demo, or run it from the multi-arch Docker image.',
     techStack: ['React 19', 'TypeScript', 'Vite', 'Tailwind', 'Express', 'PostgreSQL', 'Docker', 'Playwright'],
     codeLink: 'https://github.com/hexawulf/PiDeck',
     liveLink: 'https://pideck.dev',
-    version: 'v4.0.5',
-    releaseLink: 'https://github.com/hexawulf/PiDeck/releases/tag/v4.0.5',
+    version: 'v4.1.0',
+    releaseLink: 'https://github.com/hexawulf/PiDeck/releases/tag/v4.1.0',
     dockerLink: 'https://hub.docker.com/r/0xwulf/pideck',
   },
   {
