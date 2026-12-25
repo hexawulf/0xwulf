@@ -101,8 +101,8 @@ export const projects = [
     techStack: ['Vue 3', 'Vite', 'Bootstrap 5.3', 'Node.js', 'Express', 'MySQL 8', 'Firebase Auth'],
     codeLink: 'https://github.com/hexawulf/SnippetMate',
     liveLink: 'https://snippetmate.com',
-    version: 'v4.0.0',
-    releaseLink: 'https://github.com/hexawulf/SnippetMate/releases/tag/v4.0.0',
+    version: 'v4.0.1',
+    releaseLink: 'https://github.com/hexawulf/SnippetMate/releases/tag/v4.0.1',
   },
   {
     icon: '📊',
@@ -121,7 +121,7 @@ export const projects = [
     techStack: ['React 19', 'Express 5', 'MongoDB', 'Recharts', 'Firebase Auth'],
     codeLink: 'https://github.com/hexawulf/reading-habit-tracker',
     liveLink: 'https://mybooks.piapps.dev',
-    version: 'v1.4.0',
-    releaseLink: 'https://github.com/hexawulf/reading-habit-tracker/releases/tag/v1.4.0',
+    version: 'v1.4.1',
+    releaseLink: 'https://github.com/hexawulf/reading-habit-tracker/releases/tag/v1.4.1',
   }
 ];
