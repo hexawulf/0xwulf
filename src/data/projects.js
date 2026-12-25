@@ -6,8 +6,8 @@ export const projects = [
     techStack: ['React 19', 'TypeScript', 'Vite', 'Tailwind', 'Express', 'PostgreSQL', 'Docker', 'Playwright'],
     codeLink: 'https://github.com/hexawulf/PiDeck',
     liveLink: 'https://pideck.dev',
-    version: 'v4.1.0',
-    releaseLink: 'https://github.com/hexawulf/PiDeck/releases/tag/v4.1.0',
+    version: 'v4.2.0',
+    releaseLink: 'https://github.com/hexawulf/PiDeck/releases/tag/v4.2.0',
     dockerLink: 'https://hub.docker.com/r/0xwulf/pideck',
   },
   {
@@ -17,8 +17,8 @@ export const projects = [
     techStack: ['React 19', 'Express 5', 'TypeScript', 'Prisma', 'SQLite', 'Redis', 'Playwright', 'Docker'],
     codeLink: 'https://github.com/hexawulf/ContainerYard',
     liveLink: 'https://containeryard.org',
-    version: 'v7.3.1',
-    releaseLink: 'https://github.com/hexawulf/ContainerYard/releases/tag/v7.3.1',
+    version: 'v7.3.2',
+    releaseLink: 'https://github.com/hexawulf/ContainerYard/releases/tag/v7.3.2',
     dockerLink: 'https://hub.docker.com/r/0xwulf/containeryard',
   },
   {
