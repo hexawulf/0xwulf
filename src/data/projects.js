@@ -80,8 +80,8 @@ export const projects = [
     techStack: ['React 19', 'TypeScript', 'Vite', 'Tailwind', 'Monaco Editor', 'KaTeX', 'Vitest'],
     codeLink: 'https://github.com/hexawulf/MarkdownMate',
     liveLink: 'https://markdownmate.org',
-    version: 'v4.0.0',
-    releaseLink: 'https://github.com/hexawulf/MarkdownMate/releases/tag/v4.0.0',
+    version: 'v4.0.1',
+    releaseLink: 'https://github.com/hexawulf/MarkdownMate/releases/tag/v4.0.1',
   },
   {
     icon: '🐍',
