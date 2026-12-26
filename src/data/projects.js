@@ -70,8 +70,8 @@ export const projects = [
     techStack: ['React 19', 'TypeScript', 'Tailwind', 'Radix UI', 'Express', 'PostgreSQL', 'Drizzle', 'Playwright'],
     codeLink: 'https://github.com/hexawulf/CodePatchwork',
     liveLink: 'https://codepatchwork.com',
-    version: 'v3.3.0',
-    releaseLink: 'https://github.com/hexawulf/CodePatchwork/releases/tag/v3.3.0',
+    version: 'v3.3.1',
+    releaseLink: 'https://github.com/hexawulf/CodePatchwork/releases/tag/v3.3.1',
   },
   {
     icon: '📝',
