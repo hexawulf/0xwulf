@@ -66,12 +66,12 @@ export const projects = [
   {
     icon: '🧩',
     title: 'CodePatchwork',
-    description: 'Keyboard-first visual code snippet library with multi-facet language and tag filtering, an inline Snippet Inspector Drawer, a ⌘K/Ctrl+K command palette, collections, five Prism syntax themes, and drag-and-drop JSON round-trip import/export.',
+    description: 'Keyboard-first code snippet library with separate private and public snippets, a public gallery, multi-facet language and tag filtering, an inline Snippet Inspector Drawer, a ⌘K/Ctrl+K command palette, collections, five Prism syntax themes, and drag-and-drop JSON round-trip import/export.',
     techStack: ['React 19', 'TypeScript', 'Tailwind', 'Radix UI', 'Express', 'PostgreSQL', 'Drizzle', 'Playwright'],
     codeLink: 'https://github.com/hexawulf/CodePatchwork',
     liveLink: 'https://codepatchwork.com',
-    version: 'v3.2.0',
-    releaseLink: 'https://github.com/hexawulf/CodePatchwork/releases/tag/v3.2.0',
+    version: 'v3.3.0',
+    releaseLink: 'https://github.com/hexawulf/CodePatchwork/releases/tag/v3.3.0',
   },
   {
     icon: '📝',
