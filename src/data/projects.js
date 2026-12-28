@@ -45,12 +45,12 @@ export const projects = [
   {
     icon: '🗄️',
     title: 'sql-scratchpad',
-    description: 'Real MariaDB workspaces in the browser: a schema tree, a multi-tab SQL editor and a result grid, with a sample library dataset or your own imported .sql. Nothing is stored; each workspace runs as its own database user and is deleted after 2 h idle.',
+    description: 'Real MariaDB in the browser, ready for a classroom: a university sample database with a guided tour, visual Explain plans, a live schema diagram and exercise links that check themselves. Or import your own .sql. No accounts; each workspace is its own database and is deleted 2 minutes after its last page closes.',
     techStack: ['Vue 3', 'TypeScript', 'CodeMirror 6', 'Fastify 5', 'MariaDB 11.4', 'Playwright', 'Docker'],
     codeLink: 'https://github.com/hexawulf/sql-scratchpad',
     liveLink: 'https://sql-scratchpad.com',
-    version: 'v0.6.0',
-    releaseLink: 'https://github.com/hexawulf/sql-scratchpad/releases/tag/v0.6.0',
+    version: 'v1.0.0',
+    releaseLink: 'https://github.com/hexawulf/sql-scratchpad/releases/tag/v1.0.0',
     dockerLink: 'https://hub.docker.com/r/0xwulf/sql-scratchpad',
   },
   {
