@@ -76,12 +76,12 @@ export const projects = [
   {
     icon: '📝',
     title: 'MarkdownMate',
-    description: 'Write and preview Markdown side by side on the Monaco Editor, with math (KaTeX) and code highlighting. Documents stay in the browser and export to .md, HTML or PDF. I use it for course notes and README files.',
+    description: 'Write and preview Markdown side by side on the Monaco Editor, with math (KaTeX) and code highlighting. Tags, a Ctrl+K command palette and zip backups keep many notes in order. Documents stay in the browser and export to .md, HTML or PDF. I use it for course notes and README files.',
     techStack: ['React 19', 'TypeScript', 'Vite', 'Tailwind', 'Monaco Editor', 'KaTeX', 'Vitest'],
     codeLink: 'https://github.com/hexawulf/MarkdownMate',
     liveLink: 'https://markdownmate.org',
-    version: 'v4.0.1',
-    releaseLink: 'https://github.com/hexawulf/MarkdownMate/releases/tag/v4.0.1',
+    version: 'v5.0.0',
+    releaseLink: 'https://github.com/hexawulf/MarkdownMate/releases/tag/v5.0.0',
   },
   {
     icon: '🐍',
