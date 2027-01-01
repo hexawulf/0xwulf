@@ -6,8 +6,8 @@ export const projects = [
     techStack: ['React 19', 'TypeScript', 'Vite', 'Tailwind', 'Express', 'PostgreSQL', 'Docker', 'Playwright'],
     codeLink: 'https://github.com/hexawulf/PiDeck',
     liveLink: 'https://pideck.dev',
-    version: 'v4.2.0',
-    releaseLink: 'https://github.com/hexawulf/PiDeck/releases/tag/v4.2.0',
+    version: 'v4.2.1',
+    releaseLink: 'https://github.com/hexawulf/PiDeck/releases/tag/v4.2.1',
     dockerLink: 'https://hub.docker.com/r/0xwulf/pideck',
   },
   {
