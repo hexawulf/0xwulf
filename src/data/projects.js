@@ -49,8 +49,8 @@ export const projects = [
     techStack: ['Vue 3', 'TypeScript', 'CodeMirror 6', 'Fastify 5', 'MariaDB 11.4', 'Playwright', 'Docker'],
     codeLink: 'https://github.com/hexawulf/sql-scratchpad',
     liveLink: 'https://sql-scratchpad.com',
-    version: 'v1.2.0',
-    releaseLink: 'https://github.com/hexawulf/sql-scratchpad/releases/tag/v1.2.0',
+    version: 'v1.2.1',
+    releaseLink: 'https://github.com/hexawulf/sql-scratchpad/releases/tag/v1.2.1',
     dockerLink: 'https://hub.docker.com/r/0xwulf/sql-scratchpad',
   },
   {
